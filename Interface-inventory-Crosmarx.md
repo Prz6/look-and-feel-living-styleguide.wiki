@@ -10,7 +10,7 @@ we hebben 5 calculators getest onder verschillende factoren dat waren:
 * Navigeren
 * Typografie
 
-aan de hand van deze testen gaan we onze eigen huisstijl bouwen voor de website.
+aan de hand van deze testen gaan we onze eigen huisstijl creeeren voor de website.
 
 
 
